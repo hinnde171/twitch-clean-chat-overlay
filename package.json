@@ -1,0 +1,11 @@
+{
+  "name": "twitch-clean-chat-overlay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local zero-dependency Twitch Clean Chat OBS overlay with maximum customization",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js"
+  }
+}
